@@ -1,0 +1,10 @@
+C:\Users\yigit\OneDrive\Masaüstü\C# Projeler\DijitalSaatUygulamasi\DijitalSaatUygulamasi\bin\Debug\DijitalSaatUygulamasi.exe.config
+C:\Users\yigit\OneDrive\Masaüstü\C# Projeler\DijitalSaatUygulamasi\DijitalSaatUygulamasi\bin\Debug\DijitalSaatUygulamasi.exe
+C:\Users\yigit\OneDrive\Masaüstü\C# Projeler\DijitalSaatUygulamasi\DijitalSaatUygulamasi\bin\Debug\DijitalSaatUygulamasi.pdb
+C:\Users\yigit\OneDrive\Masaüstü\C# Projeler\DijitalSaatUygulamasi\DijitalSaatUygulamasi\obj\Debug\DijitalSaatUygulamasi.csproj.AssemblyReference.cache
+C:\Users\yigit\OneDrive\Masaüstü\C# Projeler\DijitalSaatUygulamasi\DijitalSaatUygulamasi\obj\Debug\DijitalSaatUygulamasi.Form1.resources
+C:\Users\yigit\OneDrive\Masaüstü\C# Projeler\DijitalSaatUygulamasi\DijitalSaatUygulamasi\obj\Debug\DijitalSaatUygulamasi.Properties.Resources.resources
+C:\Users\yigit\OneDrive\Masaüstü\C# Projeler\DijitalSaatUygulamasi\DijitalSaatUygulamasi\obj\Debug\DijitalSaatUygulamasi.csproj.GenerateResource.cache
+C:\Users\yigit\OneDrive\Masaüstü\C# Projeler\DijitalSaatUygulamasi\DijitalSaatUygulamasi\obj\Debug\DijitalSaatUygulamasi.csproj.CoreCompileInputs.cache
+C:\Users\yigit\OneDrive\Masaüstü\C# Projeler\DijitalSaatUygulamasi\DijitalSaatUygulamasi\obj\Debug\DijitalSaatUygulamasi.exe
+C:\Users\yigit\OneDrive\Masaüstü\C# Projeler\DijitalSaatUygulamasi\DijitalSaatUygulamasi\obj\Debug\DijitalSaatUygulamasi.pdb
