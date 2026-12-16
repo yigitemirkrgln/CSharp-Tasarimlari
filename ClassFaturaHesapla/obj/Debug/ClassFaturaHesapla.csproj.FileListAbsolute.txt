@@ -1,0 +1,10 @@
+C:\Users\Bilisim\Desktop\Yiğit Emir Karaoğlan 8 Aralık\ClassFaturaHesapla\bin\Debug\ClassFaturaHesapla.exe.config
+C:\Users\Bilisim\Desktop\Yiğit Emir Karaoğlan 8 Aralık\ClassFaturaHesapla\bin\Debug\ClassFaturaHesapla.exe
+C:\Users\Bilisim\Desktop\Yiğit Emir Karaoğlan 8 Aralık\ClassFaturaHesapla\bin\Debug\ClassFaturaHesapla.pdb
+C:\Users\Bilisim\Desktop\Yiğit Emir Karaoğlan 8 Aralık\ClassFaturaHesapla\obj\Debug\ClassFaturaHesapla.csproj.AssemblyReference.cache
+C:\Users\Bilisim\Desktop\Yiğit Emir Karaoğlan 8 Aralık\ClassFaturaHesapla\obj\Debug\ClassFaturaHesapla.Form1.resources
+C:\Users\Bilisim\Desktop\Yiğit Emir Karaoğlan 8 Aralık\ClassFaturaHesapla\obj\Debug\ClassFaturaHesapla.Properties.Resources.resources
+C:\Users\Bilisim\Desktop\Yiğit Emir Karaoğlan 8 Aralık\ClassFaturaHesapla\obj\Debug\ClassFaturaHesapla.csproj.GenerateResource.cache
+C:\Users\Bilisim\Desktop\Yiğit Emir Karaoğlan 8 Aralık\ClassFaturaHesapla\obj\Debug\ClassFaturaHesapla.csproj.CoreCompileInputs.cache
+C:\Users\Bilisim\Desktop\Yiğit Emir Karaoğlan 8 Aralık\ClassFaturaHesapla\obj\Debug\ClassFaturaHesapla.exe
+C:\Users\Bilisim\Desktop\Yiğit Emir Karaoğlan 8 Aralık\ClassFaturaHesapla\obj\Debug\ClassFaturaHesapla.pdb
