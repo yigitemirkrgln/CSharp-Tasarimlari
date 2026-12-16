@@ -1,0 +1,10 @@
+C:\Users\Bilisim\Desktop\Veli\Nesne\13. Hafta Dersleri\KutuphaneNTP\bin\Debug\KutuphaneNTP.exe.config
+C:\Users\Bilisim\Desktop\Veli\Nesne\13. Hafta Dersleri\KutuphaneNTP\bin\Debug\KutuphaneNTP.exe
+C:\Users\Bilisim\Desktop\Veli\Nesne\13. Hafta Dersleri\KutuphaneNTP\bin\Debug\KutuphaneNTP.pdb
+C:\Users\Bilisim\Desktop\Veli\Nesne\13. Hafta Dersleri\KutuphaneNTP\obj\Debug\KutuphaneNTP.csproj.AssemblyReference.cache
+C:\Users\Bilisim\Desktop\Veli\Nesne\13. Hafta Dersleri\KutuphaneNTP\obj\Debug\KutuphaneNTP.Form1.resources
+C:\Users\Bilisim\Desktop\Veli\Nesne\13. Hafta Dersleri\KutuphaneNTP\obj\Debug\KutuphaneNTP.Properties.Resources.resources
+C:\Users\Bilisim\Desktop\Veli\Nesne\13. Hafta Dersleri\KutuphaneNTP\obj\Debug\KutuphaneNTP.csproj.GenerateResource.cache
+C:\Users\Bilisim\Desktop\Veli\Nesne\13. Hafta Dersleri\KutuphaneNTP\obj\Debug\KutuphaneNTP.csproj.CoreCompileInputs.cache
+C:\Users\Bilisim\Desktop\Veli\Nesne\13. Hafta Dersleri\KutuphaneNTP\obj\Debug\KutuphaneNTP.exe
+C:\Users\Bilisim\Desktop\Veli\Nesne\13. Hafta Dersleri\KutuphaneNTP\obj\Debug\KutuphaneNTP.pdb

@@ -1,0 +1,155 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Bilisim\\Desktop\\Veli\\Nesne\\13. Hafta Dersleri\\KutuphaneNTP\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3D924BB6-8593-41AF-96DF-20829A9C96A5}|KutuphaneNTP.csproj|c:\\users\\bilisim\\desktop\\veli\\nesne\\13. hafta dersleri\\kutuphanentp\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D924BB6-8593-41AF-96DF-20829A9C96A5}|KutuphaneNTP.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D924BB6-8593-41AF-96DF-20829A9C96A5}|KutuphaneNTP.csproj|c:\\users\\bilisim\\desktop\\veli\\nesne\\13. hafta dersleri\\kutuphanentp\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3D924BB6-8593-41AF-96DF-20829A9C96A5}|KutuphaneNTP.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D924BB6-8593-41AF-96DF-20829A9C96A5}|KutuphaneNTP.csproj|c:\\users\\bilisim\\desktop\\veli\\nesne\\13. hafta dersleri\\kutuphanentp\\siniflar\\kutuphanearaclari.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D924BB6-8593-41AF-96DF-20829A9C96A5}|KutuphaneNTP.csproj|solutionrelative:siniflar\\kutuphanearaclari.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D924BB6-8593-41AF-96DF-20829A9C96A5}|KutuphaneNTP.csproj|c:\\users\\bilisim\\desktop\\veli\\nesne\\13. hafta dersleri\\kutuphanentp\\siniflar\\ogrenciuye.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D924BB6-8593-41AF-96DF-20829A9C96A5}|KutuphaneNTP.csproj|solutionrelative:siniflar\\ogrenciuye.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D924BB6-8593-41AF-96DF-20829A9C96A5}|KutuphaneNTP.csproj|c:\\users\\bilisim\\desktop\\veli\\nesne\\13. hafta dersleri\\kutuphanentp\\siniflar\\ogretmenuye.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D924BB6-8593-41AF-96DF-20829A9C96A5}|KutuphaneNTP.csproj|solutionrelative:siniflar\\ogretmenuye.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D924BB6-8593-41AF-96DF-20829A9C96A5}|KutuphaneNTP.csproj|c:\\users\\bilisim\\desktop\\veli\\nesne\\13. hafta dersleri\\kutuphanentp\\siniflar\\kisi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D924BB6-8593-41AF-96DF-20829A9C96A5}|KutuphaneNTP.csproj|solutionrelative:siniflar\\kisi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D924BB6-8593-41AF-96DF-20829A9C96A5}|KutuphaneNTP.csproj|c:\\users\\bilisim\\desktop\\veli\\nesne\\13. hafta dersleri\\kutuphanentp\\siniflar\\muhurgorme.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D924BB6-8593-41AF-96DF-20829A9C96A5}|KutuphaneNTP.csproj|solutionrelative:siniflar\\muhurgorme.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D924BB6-8593-41AF-96DF-20829A9C96A5}|KutuphaneNTP.csproj|c:\\users\\bilisim\\desktop\\veli\\nesne\\13. hafta dersleri\\kutuphanentp\\siniflar\\ibildirimgonderebilir.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D924BB6-8593-41AF-96DF-20829A9C96A5}|KutuphaneNTP.csproj|solutionrelative:siniflar\\ibildirimgonderebilir.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MuhurGorme.cs",
+              "DocumentMoniker": "C:\\Users\\Bilisim\\Desktop\\Veli\\Nesne\\13. Hafta Dersleri\\KutuphaneNTP\\Siniflar\\MuhurGorme.cs",
+              "RelativeDocumentMoniker": "Siniflar\\MuhurGorme.cs",
+              "ToolTip": "C:\\Users\\Bilisim\\Desktop\\Veli\\Nesne\\13. Hafta Dersleri\\KutuphaneNTP\\Siniflar\\MuhurGorme.cs",
+              "RelativeToolTip": "Siniflar\\MuhurGorme.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T08:52:14.019Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "KutuphaneAraclari.cs",
+              "DocumentMoniker": "C:\\Users\\Bilisim\\Desktop\\Veli\\Nesne\\13. Hafta Dersleri\\KutuphaneNTP\\Siniflar\\KutuphaneAraclari.cs",
+              "RelativeDocumentMoniker": "Siniflar\\KutuphaneAraclari.cs",
+              "ToolTip": "C:\\Users\\Bilisim\\Desktop\\Veli\\Nesne\\13. Hafta Dersleri\\KutuphaneNTP\\Siniflar\\KutuphaneAraclari.cs",
+              "RelativeToolTip": "Siniflar\\KutuphaneAraclari.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T08:44:03.664Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IBildirimGonderebilir.cs",
+              "DocumentMoniker": "C:\\Users\\Bilisim\\Desktop\\Veli\\Nesne\\13. Hafta Dersleri\\KutuphaneNTP\\Siniflar\\IBildirimGonderebilir.cs",
+              "RelativeDocumentMoniker": "Siniflar\\IBildirimGonderebilir.cs",
+              "ToolTip": "C:\\Users\\Bilisim\\Desktop\\Veli\\Nesne\\13. Hafta Dersleri\\KutuphaneNTP\\Siniflar\\IBildirimGonderebilir.cs",
+              "RelativeToolTip": "Siniflar\\IBildirimGonderebilir.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T08:28:25.464Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "OgretmenUye.cs",
+              "DocumentMoniker": "C:\\Users\\Bilisim\\Desktop\\Veli\\Nesne\\13. Hafta Dersleri\\KutuphaneNTP\\Siniflar\\OgretmenUye.cs",
+              "RelativeDocumentMoniker": "Siniflar\\OgretmenUye.cs",
+              "ToolTip": "C:\\Users\\Bilisim\\Desktop\\Veli\\Nesne\\13. Hafta Dersleri\\KutuphaneNTP\\Siniflar\\OgretmenUye.cs",
+              "RelativeToolTip": "Siniflar\\OgretmenUye.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T07:58:33.516Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Bilisim\\Desktop\\Veli\\Nesne\\13. Hafta Dersleri\\KutuphaneNTP\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\Bilisim\\Desktop\\Veli\\Nesne\\13. Hafta Dersleri\\KutuphaneNTP\\Form1.cs*",
+              "RelativeToolTip": "Form1.cs*",
+              "ViewState": "AgIAADUAAAAAAAAAAAAiwEwAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T07:56:14.589Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "OgrenciUye.cs",
+              "DocumentMoniker": "C:\\Users\\Bilisim\\Desktop\\Veli\\Nesne\\13. Hafta Dersleri\\KutuphaneNTP\\Siniflar\\OgrenciUye.cs",
+              "RelativeDocumentMoniker": "Siniflar\\OgrenciUye.cs",
+              "ToolTip": "C:\\Users\\Bilisim\\Desktop\\Veli\\Nesne\\13. Hafta Dersleri\\KutuphaneNTP\\Siniflar\\OgrenciUye.cs",
+              "RelativeToolTip": "Siniflar\\OgrenciUye.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAA1wBMAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T07:50:02.054Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Kisi.cs",
+              "DocumentMoniker": "C:\\Users\\Bilisim\\Desktop\\Veli\\Nesne\\13. Hafta Dersleri\\KutuphaneNTP\\Siniflar\\Kisi.cs",
+              "RelativeDocumentMoniker": "Siniflar\\Kisi.cs",
+              "ToolTip": "C:\\Users\\Bilisim\\Desktop\\Veli\\Nesne\\13. Hafta Dersleri\\KutuphaneNTP\\Siniflar\\Kisi.cs",
+              "RelativeToolTip": "Siniflar\\Kisi.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T07:40:51.395Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Bilisim\\Desktop\\Veli\\Nesne\\13. Hafta Dersleri\\KutuphaneNTP\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\Bilisim\\Desktop\\Veli\\Nesne\\13. Hafta Dersleri\\KutuphaneNTP\\Form1.cs [Design]*",
+              "RelativeToolTip": "Form1.cs [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T07:37:36.385Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
