@@ -1,0 +1,10 @@
+C:\Users\Bilisim\Desktop\Yiğit Emir Karaoğlan 8 Aralık\OtoparkUcretliClass\bin\Debug\OtoparkUcretliClass.exe.config
+C:\Users\Bilisim\Desktop\Yiğit Emir Karaoğlan 8 Aralık\OtoparkUcretliClass\bin\Debug\OtoparkUcretliClass.exe
+C:\Users\Bilisim\Desktop\Yiğit Emir Karaoğlan 8 Aralık\OtoparkUcretliClass\bin\Debug\OtoparkUcretliClass.pdb
+C:\Users\Bilisim\Desktop\Yiğit Emir Karaoğlan 8 Aralık\OtoparkUcretliClass\obj\Debug\OtoparkUcretliClass.csproj.AssemblyReference.cache
+C:\Users\Bilisim\Desktop\Yiğit Emir Karaoğlan 8 Aralık\OtoparkUcretliClass\obj\Debug\OtoparkUcretliClass.Form1.resources
+C:\Users\Bilisim\Desktop\Yiğit Emir Karaoğlan 8 Aralık\OtoparkUcretliClass\obj\Debug\OtoparkUcretliClass.Properties.Resources.resources
+C:\Users\Bilisim\Desktop\Yiğit Emir Karaoğlan 8 Aralık\OtoparkUcretliClass\obj\Debug\OtoparkUcretliClass.csproj.GenerateResource.cache
+C:\Users\Bilisim\Desktop\Yiğit Emir Karaoğlan 8 Aralık\OtoparkUcretliClass\obj\Debug\OtoparkUcretliClass.csproj.CoreCompileInputs.cache
+C:\Users\Bilisim\Desktop\Yiğit Emir Karaoğlan 8 Aralık\OtoparkUcretliClass\obj\Debug\OtoparkUcretliClass.exe
+C:\Users\Bilisim\Desktop\Yiğit Emir Karaoğlan 8 Aralık\OtoparkUcretliClass\obj\Debug\OtoparkUcretliClass.pdb

@@ -1,0 +1,10 @@
+C:\Users\Bilisim\Desktop\Yiğit Emir Karaoğlan 8 Aralık\KutuphaneTeslimUcretiClass\bin\Debug\KutuphaneTeslimUcretiClass.exe.config
+C:\Users\Bilisim\Desktop\Yiğit Emir Karaoğlan 8 Aralık\KutuphaneTeslimUcretiClass\bin\Debug\KutuphaneTeslimUcretiClass.exe
+C:\Users\Bilisim\Desktop\Yiğit Emir Karaoğlan 8 Aralık\KutuphaneTeslimUcretiClass\bin\Debug\KutuphaneTeslimUcretiClass.pdb
+C:\Users\Bilisim\Desktop\Yiğit Emir Karaoğlan 8 Aralık\KutuphaneTeslimUcretiClass\obj\Debug\KutuphaneTeslimUcretiClass.csproj.AssemblyReference.cache
+C:\Users\Bilisim\Desktop\Yiğit Emir Karaoğlan 8 Aralık\KutuphaneTeslimUcretiClass\obj\Debug\KutuphaneTeslimUcretiClass.Form1.resources
+C:\Users\Bilisim\Desktop\Yiğit Emir Karaoğlan 8 Aralık\KutuphaneTeslimUcretiClass\obj\Debug\KutuphaneTeslimUcretiClass.Properties.Resources.resources
+C:\Users\Bilisim\Desktop\Yiğit Emir Karaoğlan 8 Aralık\KutuphaneTeslimUcretiClass\obj\Debug\KutuphaneTeslimUcretiClass.csproj.GenerateResource.cache
+C:\Users\Bilisim\Desktop\Yiğit Emir Karaoğlan 8 Aralık\KutuphaneTeslimUcretiClass\obj\Debug\KutuphaneTeslimUcretiClass.csproj.CoreCompileInputs.cache
+C:\Users\Bilisim\Desktop\Yiğit Emir Karaoğlan 8 Aralık\KutuphaneTeslimUcretiClass\obj\Debug\KutuphaneTeslimUcretiClass.exe
+C:\Users\Bilisim\Desktop\Yiğit Emir Karaoğlan 8 Aralık\KutuphaneTeslimUcretiClass\obj\Debug\KutuphaneTeslimUcretiClass.pdb
