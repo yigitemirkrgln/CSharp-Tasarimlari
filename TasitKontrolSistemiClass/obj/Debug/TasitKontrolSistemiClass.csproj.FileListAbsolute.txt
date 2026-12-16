@@ -1,0 +1,11 @@
+C:\Users\Bilisim\Desktop\YİĞİT EMİR KARAOĞLAN\TasitKontrolSistemiClass\obj\Debug\TasitKontrolSistemiClass.csproj.AssemblyReference.cache
+C:\Users\Bilisim\Desktop\YİĞİT EMİR KARAOĞLAN\TasitKontrolSistemiClass\obj\Debug\TasitYonetimSistemi.AnaForm.resources
+C:\Users\Bilisim\Desktop\YİĞİT EMİR KARAOĞLAN\TasitKontrolSistemiClass\obj\Debug\TasitYonetimSistemi.AracEkleForm.resources
+C:\Users\Bilisim\Desktop\YİĞİT EMİR KARAOĞLAN\TasitKontrolSistemiClass\obj\Debug\TasitKontrolSistemiClass.Properties.Resources.resources
+C:\Users\Bilisim\Desktop\YİĞİT EMİR KARAOĞLAN\TasitKontrolSistemiClass\obj\Debug\TasitKontrolSistemiClass.csproj.GenerateResource.cache
+C:\Users\Bilisim\Desktop\YİĞİT EMİR KARAOĞLAN\TasitKontrolSistemiClass\obj\Debug\TasitKontrolSistemiClass.csproj.CoreCompileInputs.cache
+C:\Users\Bilisim\Desktop\YİĞİT EMİR KARAOĞLAN\TasitKontrolSistemiClass\bin\Debug\TasitKontrolSistemiClass.exe.config
+C:\Users\Bilisim\Desktop\YİĞİT EMİR KARAOĞLAN\TasitKontrolSistemiClass\bin\Debug\TasitKontrolSistemiClass.exe
+C:\Users\Bilisim\Desktop\YİĞİT EMİR KARAOĞLAN\TasitKontrolSistemiClass\bin\Debug\TasitKontrolSistemiClass.pdb
+C:\Users\Bilisim\Desktop\YİĞİT EMİR KARAOĞLAN\TasitKontrolSistemiClass\obj\Debug\TasitKontrolSistemiClass.exe
+C:\Users\Bilisim\Desktop\YİĞİT EMİR KARAOĞLAN\TasitKontrolSistemiClass\obj\Debug\TasitKontrolSistemiClass.pdb

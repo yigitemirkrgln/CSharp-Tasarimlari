@@ -1,0 +1,10 @@
+C:\Users\Bilisim\Desktop\YİĞİT EMİR KARAOĞLAN\OgrenciUniversiteClass\bin\Debug\OgrenciUniversiteClass.exe.config
+C:\Users\Bilisim\Desktop\YİĞİT EMİR KARAOĞLAN\OgrenciUniversiteClass\bin\Debug\OgrenciUniversiteClass.exe
+C:\Users\Bilisim\Desktop\YİĞİT EMİR KARAOĞLAN\OgrenciUniversiteClass\bin\Debug\OgrenciUniversiteClass.pdb
+C:\Users\Bilisim\Desktop\YİĞİT EMİR KARAOĞLAN\OgrenciUniversiteClass\obj\Debug\OgrenciUniversiteClass.csproj.AssemblyReference.cache
+C:\Users\Bilisim\Desktop\YİĞİT EMİR KARAOĞLAN\OgrenciUniversiteClass\obj\Debug\OgrenciUniversiteClass.Form1.resources
+C:\Users\Bilisim\Desktop\YİĞİT EMİR KARAOĞLAN\OgrenciUniversiteClass\obj\Debug\OgrenciUniversiteClass.Properties.Resources.resources
+C:\Users\Bilisim\Desktop\YİĞİT EMİR KARAOĞLAN\OgrenciUniversiteClass\obj\Debug\OgrenciUniversiteClass.csproj.GenerateResource.cache
+C:\Users\Bilisim\Desktop\YİĞİT EMİR KARAOĞLAN\OgrenciUniversiteClass\obj\Debug\OgrenciUniversiteClass.csproj.CoreCompileInputs.cache
+C:\Users\Bilisim\Desktop\YİĞİT EMİR KARAOĞLAN\OgrenciUniversiteClass\obj\Debug\OgrenciUniversiteClass.exe
+C:\Users\Bilisim\Desktop\YİĞİT EMİR KARAOĞLAN\OgrenciUniversiteClass\obj\Debug\OgrenciUniversiteClass.pdb
