@@ -1,0 +1,10 @@
+C:\Users\Bilisim\Desktop\YİĞİT EMİR KARAOĞLAN\EvTanimlayiciYapiciMetot\bin\Debug\EvTanimlayiciYapiciMetot.exe.config
+C:\Users\Bilisim\Desktop\YİĞİT EMİR KARAOĞLAN\EvTanimlayiciYapiciMetot\bin\Debug\EvTanimlayiciYapiciMetot.exe
+C:\Users\Bilisim\Desktop\YİĞİT EMİR KARAOĞLAN\EvTanimlayiciYapiciMetot\bin\Debug\EvTanimlayiciYapiciMetot.pdb
+C:\Users\Bilisim\Desktop\YİĞİT EMİR KARAOĞLAN\EvTanimlayiciYapiciMetot\obj\Debug\EvTanimlayiciYapiciMetot.csproj.AssemblyReference.cache
+C:\Users\Bilisim\Desktop\YİĞİT EMİR KARAOĞLAN\EvTanimlayiciYapiciMetot\obj\Debug\EvTanimlayiciYapiciMetot.Form1.resources
+C:\Users\Bilisim\Desktop\YİĞİT EMİR KARAOĞLAN\EvTanimlayiciYapiciMetot\obj\Debug\EvTanimlayiciYapiciMetot.Properties.Resources.resources
+C:\Users\Bilisim\Desktop\YİĞİT EMİR KARAOĞLAN\EvTanimlayiciYapiciMetot\obj\Debug\EvTanimlayiciYapiciMetot.csproj.GenerateResource.cache
+C:\Users\Bilisim\Desktop\YİĞİT EMİR KARAOĞLAN\EvTanimlayiciYapiciMetot\obj\Debug\EvTanimlayiciYapiciMetot.csproj.CoreCompileInputs.cache
+C:\Users\Bilisim\Desktop\YİĞİT EMİR KARAOĞLAN\EvTanimlayiciYapiciMetot\obj\Debug\EvTanimlayiciYapiciMetot.exe
+C:\Users\Bilisim\Desktop\YİĞİT EMİR KARAOĞLAN\EvTanimlayiciYapiciMetot\obj\Debug\EvTanimlayiciYapiciMetot.pdb

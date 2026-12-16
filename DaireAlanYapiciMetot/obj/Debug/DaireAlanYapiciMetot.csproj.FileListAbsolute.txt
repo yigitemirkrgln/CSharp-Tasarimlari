@@ -1,0 +1,10 @@
+C:\Users\Bilisim\Desktop\YİĞİT EMİR KARAOĞLAN\DaireAlanYapiciMetot\bin\Debug\DaireAlanYapiciMetot.exe.config
+C:\Users\Bilisim\Desktop\YİĞİT EMİR KARAOĞLAN\DaireAlanYapiciMetot\bin\Debug\DaireAlanYapiciMetot.exe
+C:\Users\Bilisim\Desktop\YİĞİT EMİR KARAOĞLAN\DaireAlanYapiciMetot\bin\Debug\DaireAlanYapiciMetot.pdb
+C:\Users\Bilisim\Desktop\YİĞİT EMİR KARAOĞLAN\DaireAlanYapiciMetot\obj\Debug\DaireAlanYapiciMetot.csproj.AssemblyReference.cache
+C:\Users\Bilisim\Desktop\YİĞİT EMİR KARAOĞLAN\DaireAlanYapiciMetot\obj\Debug\DaireAlanYapiciMetot.Form1.resources
+C:\Users\Bilisim\Desktop\YİĞİT EMİR KARAOĞLAN\DaireAlanYapiciMetot\obj\Debug\DaireAlanYapiciMetot.Properties.Resources.resources
+C:\Users\Bilisim\Desktop\YİĞİT EMİR KARAOĞLAN\DaireAlanYapiciMetot\obj\Debug\DaireAlanYapiciMetot.csproj.GenerateResource.cache
+C:\Users\Bilisim\Desktop\YİĞİT EMİR KARAOĞLAN\DaireAlanYapiciMetot\obj\Debug\DaireAlanYapiciMetot.csproj.CoreCompileInputs.cache
+C:\Users\Bilisim\Desktop\YİĞİT EMİR KARAOĞLAN\DaireAlanYapiciMetot\obj\Debug\DaireAlanYapiciMetot.exe
+C:\Users\Bilisim\Desktop\YİĞİT EMİR KARAOĞLAN\DaireAlanYapiciMetot\obj\Debug\DaireAlanYapiciMetot.pdb
