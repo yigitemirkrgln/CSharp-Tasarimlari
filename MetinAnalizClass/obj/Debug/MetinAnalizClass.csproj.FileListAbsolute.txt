@@ -1,0 +1,10 @@
+C:\Users\Bilisim\Desktop\Yiğit Emir Karaoğlan - 9 Aralık\MetinAnalizClass\bin\Debug\MetinAnalizClass.exe.config
+C:\Users\Bilisim\Desktop\Yiğit Emir Karaoğlan - 9 Aralık\MetinAnalizClass\bin\Debug\MetinAnalizClass.exe
+C:\Users\Bilisim\Desktop\Yiğit Emir Karaoğlan - 9 Aralık\MetinAnalizClass\bin\Debug\MetinAnalizClass.pdb
+C:\Users\Bilisim\Desktop\Yiğit Emir Karaoğlan - 9 Aralık\MetinAnalizClass\obj\Debug\MetinAnalizClass.csproj.AssemblyReference.cache
+C:\Users\Bilisim\Desktop\Yiğit Emir Karaoğlan - 9 Aralık\MetinAnalizClass\obj\Debug\MetinAnalizClass.Form1.resources
+C:\Users\Bilisim\Desktop\Yiğit Emir Karaoğlan - 9 Aralık\MetinAnalizClass\obj\Debug\MetinAnalizClass.Properties.Resources.resources
+C:\Users\Bilisim\Desktop\Yiğit Emir Karaoğlan - 9 Aralık\MetinAnalizClass\obj\Debug\MetinAnalizClass.csproj.GenerateResource.cache
+C:\Users\Bilisim\Desktop\Yiğit Emir Karaoğlan - 9 Aralık\MetinAnalizClass\obj\Debug\MetinAnalizClass.csproj.CoreCompileInputs.cache
+C:\Users\Bilisim\Desktop\Yiğit Emir Karaoğlan - 9 Aralık\MetinAnalizClass\obj\Debug\MetinAnalizClass.exe
+C:\Users\Bilisim\Desktop\Yiğit Emir Karaoğlan - 9 Aralık\MetinAnalizClass\obj\Debug\MetinAnalizClass.pdb
